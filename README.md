@@ -6,7 +6,7 @@ Each project ships its code and data, and says plainly what was and was not show
 <p align="center">
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
 <a href="#user-content-chaos-you-can-prove"><img src="brand/door-chaos.svg" width="200" height="84" alt="Chaos you can prove: 3 projects"></a>
-<a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 9 projects"></a>
+<a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 10 projects"></a>
 <a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 2 projects"></a>
 <br>
 <a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 2 projects"></a>
@@ -14,7 +14,7 @@ Each project ships its code and data, and says plainly what was and was not show
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, twenty-five projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, twenty-six projects. Click a door to jump to its projects.</sub></p>
 
 Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
@@ -32,6 +32,15 @@ exists, and a separate seat computes the answer without seeing the prediction. S
 FAILED, next to the results that held.
 
 ## Newest
+
+**[certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton)** (November 2026, v1.0). A mountain pass has exactly one way
+downhill. Don Page's 1978 curved space is a pass in the landscape of closed universes with a positive cosmological
+constant, and the number of ways it can slide downhill decides the sign of its contribution to the quantum sum over
+universes. Earlier work proved "at least one" and computed "exactly one"; this release proves the missing half, no
+second, with two certificates anyone can re-run in minutes and the finite arithmetic checked in Lean. Also: two slips
+found in a published equation for this problem, and exact vibration patterns built from a space's symmetries.
+Twenty sealed tests listed, eleven FAILED kept; internal AI referees, not external peer review.
+[doi:10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248)
 
 **[exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings)** (November 2026, v1.1). A proven ceiling on how
 much a channel with memory can carry is usually a decimal out of an optimiser. For five classic channels (Ising,
@@ -107,6 +116,8 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 
 ### Gravity and black holes
 
+- [**certified-page-instanton**](https://github.com/Hashirama1337s/certified-page-instanton) - Page's 1978 instanton has exactly one way downhill, proved with two
+  replayable certificates; plus exact vibration patterns built from symmetries; the next space in the family stays open.
 - [**certified-dark-core**](https://github.com/Hashirama1337s/certified-dark-core) - Can a hollow-shell ball of dark matter
   be stable? Certified linear stability of the one-node Gross-Pitaevskii-Poisson state for every central amplitude in
   [1.597, 1.983], with certified growing modes at 1.595 and 1.985 (computer-assisted; internal referees, an
@@ -209,6 +220,7 @@ The status words mean the same thing everywhere.
 | If you want to... | Start here |
 |---|---|
 | replay the exact ceilings of five channels with memory | [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) (Python with python-flint and mpmath; each certificate replays in seconds) |
+| replay the proof that the Page instanton has exactly one unstable direction | [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) (Python with python-flint, sympy, numpy and mpmath; each certificate replays in minutes) |
 | re-check the certified capacity windows of three channels with memory | [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels) (Python with numpy, scipy and python-flint; a ceiling certificate in seconds, a floor in about a minute) |
 | re-check the certified bounds on Blackwell's trapdoor channel | [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) (Python with numpy and python-flint; the ceiling in under a second, the full floor in about 25 minutes) |
 | check the equations and exact conic counts of six record quartic surfaces | [conic-records](https://github.com/Hashirama1337s/conic-records) (PARI/GP for the lattice proofs, seconds each; Singular, msolve and python-flint for the rest) |
@@ -279,6 +291,7 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 
 | Project | Door | Archive |
 |---|---|---|
+| [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | Gravity and black holes | [doi:10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
 | [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) | Information and codes | [doi:10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) |
 | [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels) | Information and codes | [doi:10.5281/zenodo.24472620](https://doi.org/10.5281/zenodo.24472620) |
 | [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) | Information and codes | [doi:10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961) |
