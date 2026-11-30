@@ -7,14 +7,14 @@ Each project ships its code and data, and says plainly what was and was not show
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
 <a href="#user-content-chaos-you-can-prove"><img src="brand/door-chaos.svg" width="200" height="84" alt="Chaos you can prove: 3 projects"></a>
 <a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 10 projects"></a>
-<a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 2 projects"></a>
+<a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 3 projects"></a>
 <br>
 <a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 2 projects"></a>
 <a href="#user-content-measuring-real-devices"><img src="brand/door-devices.svg" width="200" height="84" alt="Measuring real devices: 2 projects"></a>
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, twenty-six projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, twenty-seven projects. Click a door to jump to its projects.</sub></p>
 
 Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
@@ -165,6 +165,10 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
   "heat dial" that pushes its zeros onto one line. We proved the dial never needs to go past 0.449938 for the modular
   form eta(z)eta(23z), where classical theory gives 1/2; we found no earlier bound below 1/2 in degree 2. Nothing here
   bears on the Riemann hypothesis itself.
+- [**debruijn-newman-elliptic-curve**](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) - The same heat
+  dial, now for the L-function of an elliptic curve (conductor 11): we proved it never needs to go past 0.449938, where
+  classical theory gives 1/2; at our dated search floor, the first such bound for any newform of weight 2 or more.
+  AI-reviewed, not yet by a human expert; it bears on neither BSD nor the Riemann hypothesis.
 
 ### Quantum systems and their parts
 
@@ -219,6 +223,7 @@ The status words mean the same thing everywhere.
 
 | If you want to... | Start here |
 |---|---|
+| count the zeros of an elliptic curve's heat-flowed L-function inside a rectangle you choose | [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) (Python with gmpy2, mpmath and python-flint; the checks replay in about 10 minutes) |
 | replay the exact ceilings of five channels with memory | [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) (Python with python-flint and mpmath; each certificate replays in seconds) |
 | replay the proof that the Page instanton has exactly one unstable direction | [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) (Python with python-flint, sympy, numpy and mpmath; each certificate replays in minutes) |
 | re-check the certified capacity windows of three channels with memory | [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels) (Python with numpy, scipy and python-flint; a ceiling certificate in seconds, a floor in about a minute) |
@@ -243,7 +248,8 @@ Each repository lists its exact commands and expected outputs, and most carry a 
 ## What we do not claim
 
 - Several proofs were checked by independent AI reviewers and **not yet by a human expert** (for example
-  ramanujan-septic-galois and debruijn-newman-degree-two). That reading is the real bar, and we ask for it.
+  ramanujan-septic-galois, debruijn-newman-degree-two and debruijn-newman-elliptic-curve). That reading is the real bar,
+  and we ask for it.
 - "We found no earlier ..." is a search floor (a dated search of named sources), not a clearance.
 - Records can fall: circle-packing lists every packing others have since beaten or tied.
 - The Wi-Fi cell is a simulation study; the Kinect results are one unit, one operator.
@@ -291,6 +297,7 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 
 | Project | Door | Archive |
 |---|---|---|
+| [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | Numbers and Ramanujan | [doi:10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
 | [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | Gravity and black holes | [doi:10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
 | [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) | Information and codes | [doi:10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) |
 | [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels) | Information and codes | [doi:10.5281/zenodo.24472620](https://doi.org/10.5281/zenodo.24472620) |
