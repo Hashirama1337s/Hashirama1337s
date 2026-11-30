@@ -18,7 +18,7 @@ failures included.
 
 <p align="center"><sub>Seven doors, twenty-seven projects. Click a door to jump to its projects.</sub></p>
 
-Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
+**Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
 ## Selected results
 
