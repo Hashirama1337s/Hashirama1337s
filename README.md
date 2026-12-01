@@ -63,7 +63,7 @@ device. Each repository says which, claim by claim.
 
 - **No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker
   programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says
-  so in its first line. An expert reading is the real bar.
+  so in its first line. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.
 - "We found no earlier ..." is a search floor (a dated search of named sources), not a clearance.
 - Computer-assisted proofs trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point,
   and some are conditional on cited results. Each repository names its assumptions.
