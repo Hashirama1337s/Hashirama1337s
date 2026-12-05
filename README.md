@@ -2,8 +2,9 @@
 
 **An independent lab for certified computation in mathematics and physics: computer-assisted proofs, rigorous
 bounds with replayable certificates, and finite steps checked in Lean.**
-Every project ships its code and data and states what was and was not shown; most also ship pre-registered tests,
-failures included.
+A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, computer-assisted
+steps come with the programs and outputs to replay them, and most projects ship a prediction written down and hashed
+before the decisive run. Failed tests stay on the page, and each repository says what was and was not shown.
 
 <p align="center">
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
@@ -29,10 +30,10 @@ referee seats only; **none has yet been read by a human expert or passed peer re
 |---|---|---|
 | **De Bruijn-Newman constant of an elliptic curve.** $`0 \le \Lambda \le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | ![PROVED](brand/chips/proved.svg) computer-assisted | [10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
 | **The Page instanton.** Page's 1978 Einstein metric on $`\mathbb{CP}^2\#\overline{\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\Delta_L-2\Lambda`$, all sectors counted; "at least one" was proved before, "exactly one" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | ![PROVED](brand/chips/proved.svg) computer-assisted; two certificates (the second covers the four hardest cells); finite arithmetic in Lean | [10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
+| **Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | ![PROVED](brand/chips/proved.svg) for two qubits; computer-assisted for generic three-qubit worlds (trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured | [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
 | **Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\gamma \in [0.3558019224 \pm 6.97\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman) | ![PROVED](brand/chips/proved.svg) computer-assisted | [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877) |
 | **Spin ceiling of Bowen-York black holes.** $`\sup J/M_{\mathrm{ADM}}^2 \in [0.9282004538, 0.9282004687]`$, not attained; it equals the spin of the extreme ($`\mu = 0`$) data, certified in an interval $`2.6\times 10^{-11}`$ wide. [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin) | ![PROVED](brand/chips/proved.svg) computer-assisted | [10.5281/zenodo.24233955](https://doi.org/10.5281/zenodo.24233955) |
 | **Blackwell's trapdoor channel (1961).** $`0.5749319 \le C \le 0.5749683`$ bits per use, where the best proven interval we found in print was $`0.5 < C \le 0.5849625`$. [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) | ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961) |
-| **Exact ceilings for channels with memory.** Ising channel: $`0.544311327267 \le C \le 0.544571151943`$. For five channels, 29 order-$`k`$ ceilings $`U_k`$ written exactly, with $`a = 2^{-U_k}`$ algebraic (for example $`16a^7 = 27(1-a)^3`$), each with a replayable certificate. [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) | ![CERTIFIED](brand/chips/certified.svg) the Ising window and 24 of the 29 ceilings (5 post hoc); algebraicity at every order is a proof draft | [10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) |
 | **Quartic surfaces with record numbers of conics.** Explicit equations for six smooth quartics with exactly 656, 664, 704, 736, 660 and 640 conics, every conic exact; the 656 surface is real with all its conics real, the most known on a real quartic. Existence and lattice data are Degtyarev's. [conic-records](https://github.com/Hashirama1337s/conic-records) | exact; counts proved by a lattice argument; the 656 surface's reality and intersections ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24413371](https://doi.org/10.5281/zenodo.24413371) |
 
 ## In plain words
@@ -101,6 +102,10 @@ device. Each repository says which, claim by claim.
 - certified-bowen-york-spin concerns one family of computer-built black-hole data (conformally flat Bowen-York), not
   astrophysical black holes; it trusts ball arithmetic, cites standard facts listed in its paper, and credits Dain and
   Gabach Clement for the monotonicity it records.
+- time-blind-twin: the three-qubit theorem is computer-assisted (it trusts Singular; 1 of its 168 charts was
+  re-implemented independently) and holds outside an exceptional set of worlds it does not describe. The stray count
+  $`2d(d-1)`$ is proved with multiplicity only; that it is the generic count is a conjecture with exact evidence at
+  d = 3 to 6. Lean checks six short identities, not the theorems. Two qutrits are open.
 - certified-chen-lebrun-weber is conditional on the results it cites (listed in its paper), one of them a preprint.
 - certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not
   the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one
@@ -108,6 +113,9 @@ device. Each repository says which, claim by claim.
 
 ## Recent releases
 
+- **time-blind-twin** v1.0 (December 2026). A dance film with no label for which way it runs: real-number
+  ("time-blind") probes of a quantum world miss its reversed twin and, for two qubits and generic three-qubit worlds,
+  nothing else; five sealed tests, three HOLD and two FAILED, kept. Whether the same holds for two qutrits is open, and a sealed test of it is running.
 - **debruijn-newman-elliptic-curve** v1.0 (November 2026). The degree-two method ported to weight 2; six sealed tests,
   all HOLD (two under sealed amendments).
 - **certified-page-instanton** v1.0 (November 2026). Also identifies two coefficient slips in a published master
@@ -198,7 +206,11 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 - [**moment-map-local-maxima**](https://github.com/Hashirama1337s/moment-map-local-maxima) - Which ways of splitting a
   quantum system into parts are stable (locally least-interacting)? For a simple spectrum, an exact classification with complete
   proofs, which explains class counts McConnell and Jennings had computed numerically; degenerate spectra stay open.
-- [**time-blind-twin**](https://github.com/Hashirama1337s/time-blind-twin) - Probe a quantum world with test states built from real numbers only, which cannot tell a film run forwards from the same film run backwards, and you can never tell the true split into parts from its mirror image, the twin, an explicit matrix built from the energy and the state. Proved for two qubits and, computer-assisted, for almost every three-qubit world; the twin is then the only thing missed.
+- [**time-blind-twin**](https://github.com/Hashirama1337s/time-blind-twin) - Hand someone a film of a dance with no
+  label saying which way to run it: they can work out the dancers and the partners, but never which way the film runs.
+  Real-number ("time-blind") data on a quantum world have the same blind spot, a reversed twin of its split into parts
+  with an explicit recipe, and we proved nothing else sneaks in: for two qubits, and computer-assisted for almost every
+  three-qubit world.
 - [**certified-qubit-peel**](https://github.com/Hashirama1337s/certified-qubit-peel) - A published qubit-building search,
   re-run with its authors' own notebook against certified best splits: 2 to 3.4 times the best on the four largest
   splits, the best on the six smaller ones, and its headline result (a leftover interaction of about 2.9 percent) holds.
