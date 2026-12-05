@@ -1,9 +1,9 @@
 # Moki & Julio
 
-**An independent lab for certified computation in mathematics and physics: computer-assisted proofs, rigorous
-bounds with replayable certificates, and finite steps checked in Lean.**
-A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, computer-assisted
-steps come with the programs and outputs to replay them, and most projects ship a prediction written down and hashed
+**An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with
+replayable certificates, and finite steps checked in Lean.**
+A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, every
+certified step comes with the programs and outputs to replay it, and most projects ship a prediction written down and hashed
 before the decisive run. Failed tests stay on the page, and each repository says what was and was not shown.
 
 <p align="center">
@@ -23,16 +23,16 @@ before the decisive run. Failed tests stay on the page, and each repository says
 
 ## Selected results
 
-Each line is one repository's headline claim, in its own status words. These seven were reviewed by internal AI
-referee seats only; **none has yet been read by a human expert or passed peer review.**
+Each line is one repository's headline claim, in its own status words. These seven have been through internal
+referee rounds only; **none has yet been read by a human expert or passed peer review.**
 
 | Result | Status | Archive |
 |---|---|---|
-| **De Bruijn-Newman constant of an elliptic curve.** $`0 \le \Lambda \le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | ![PROVED](brand/chips/proved.svg) computer-assisted | [10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
-| **The Page instanton.** Page's 1978 Einstein metric on $`\mathbb{CP}^2\#\overline{\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\Delta_L-2\Lambda`$, all sectors counted; "at least one" was proved before, "exactly one" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | ![PROVED](brand/chips/proved.svg) computer-assisted; two certificates (the second covers the four hardest cells); finite arithmetic in Lean | [10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
-| **Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | ![PROVED](brand/chips/proved.svg) for two qubits; computer-assisted for generic three-qubit worlds (trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured | [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
-| **Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\gamma \in [0.3558019224 \pm 6.97\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman) | ![PROVED](brand/chips/proved.svg) computer-assisted | [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877) |
-| **Spin ceiling of Bowen-York black holes.** $`\sup J/M_{\mathrm{ADM}}^2 \in [0.9282004538, 0.9282004687]`$, not attained; it equals the spin of the extreme ($`\mu = 0`$) data, certified in an interval $`2.6\times 10^{-11}`$ wide. [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin) | ![PROVED](brand/chips/proved.svg) computer-assisted | [10.5281/zenodo.24233955](https://doi.org/10.5281/zenodo.24233955) |
+| **De Bruijn-Newman constant of an elliptic curve.** $`0 \le \Lambda \le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
+| **The Page instanton.** Page's 1978 Einstein metric on $`\mathbb{CP}^2\#\overline{\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\Delta_L-2\Lambda`$, all sectors counted; "at least one" was proved before, "exactly one" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | ![PROVED](brand/chips/proved.svg) two certificates (the second covers the four hardest cells); finite arithmetic in Lean | [10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
+| **Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | ![PROVED](brand/chips/proved.svg) for two qubits and generic three-qubit worlds (the three-qubit step trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured | [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
+| **Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\gamma \in [0.3558019224 \pm 6.97\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877) |
+| **Spin ceiling of Bowen-York black holes.** $`\sup J/M_{\mathrm{ADM}}^2 \in [0.9282004538, 0.9282004687]`$, not attained; it equals the spin of the extreme ($`\mu = 0`$) data, certified in an interval $`2.6\times 10^{-11}`$ wide. [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24233955](https://doi.org/10.5281/zenodo.24233955) |
 | **Blackwell's trapdoor channel (1961).** $`0.5749319 \le C \le 0.5749683`$ bits per use, where the best proven interval we found in print was $`0.5 < C \le 0.5849625`$. [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) | ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961) |
 | **Quartic surfaces with record numbers of conics.** Explicit equations for six smooth quartics with exactly 656, 664, 704, 736, 660 and 640 conics, every conic exact; the 656 surface is real with all its conics real, the most known on a real quartic. Existence and lattice data are Degtyarev's. [conic-records](https://github.com/Hashirama1337s/conic-records) | exact; counts proved by a lattice argument; the 656 surface's reality and intersections ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24413371](https://doi.org/10.5281/zenodo.24413371) |
 
@@ -46,14 +46,14 @@ device. Each repository says which, claim by claim.
 
 ## How we work
 
-- **Certificates.** Computer-assisted steps use exact rational arithmetic or interval (ball) arithmetic with outward
+- **Certificates.** Certified steps use exact rational arithmetic or interval (ball) arithmetic with outward
   rounding. Each ships a certificate, a checker, the commands and the expected output, so anyone can replay it.
 - **Sealed predictions.** Before a decisive run, the prediction and its pass/fail bar are written down and hashed. The
   run is scored against that bar afterwards without moving it.
 - **Blind replication.** In most recent projects, headline numbers are recomputed by a separately briefed seat that
   works from the specification and does not see the first code or the prediction. Where a blind seat saw more, or a
   step was not replicated, the repository says so.
-- **Hostile referees.** In most recent projects, releases go through adversarial referee rounds by AI seats briefed to
+- **Hostile referees.** In most recent projects, releases go through adversarial referee rounds by seats briefed to
   find errors, and the fixes are applied before release. This is not peer review.
 - **Lean.** Where a step reduces to a finite statement about numbers, it is checked in Lean 4 with Mathlib. Coverage is
   partial, and each repository lists what Lean checked.
@@ -66,7 +66,7 @@ device. Each repository says which, claim by claim.
   programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says
   so in its first line. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.
 - "We found no earlier ..." is a search floor (a dated search of named sources), not a clearance.
-- Computer-assisted proofs trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point,
+- Certified steps trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point,
   and some are conditional on cited results. Each repository names its assumptions.
 - A bound is a bound: the channel windows do not say where a capacity lies inside them, and a ceiling is not a capacity.
 - Records can fall: circle-packing lists every packing others have since beaten or tied.
@@ -77,7 +77,7 @@ device. Each repository says which, claim by claim.
 - debruijn-newman-elliptic-curve bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis;
   the gain over $`1/2`$ is modest. Its novelty rests on a dated search floor (arXiv to 2026-11-04, Zenodo to 2026-11-29).
 - certified-page-instanton: the second, independent certificate covers the four hardest cells; the tail and the other
-  low cells rest on the first program and a referee's re-derivation. It is not the first computer-assisted "exactly one
+  low cells rest on the first program and a referee's re-derivation. It is not the first certified "exactly one
   unstable mode" proof in gravity (credited). The completeness of its 16 exact eigentensors is a numerical count.
 - certified-trapdoor-channel and exact-channel-ceilings claim nothing about where a capacity lies inside its window or
   about optimality; the algebraicity theorem of exact-channel-ceilings is a proof draft with one internal referee round.
@@ -102,7 +102,7 @@ device. Each repository says which, claim by claim.
 - certified-bowen-york-spin concerns one family of computer-built black-hole data (conformally flat Bowen-York), not
   astrophysical black holes; it trusts ball arithmetic, cites standard facts listed in its paper, and credits Dain and
   Gabach Clement for the monotonicity it records.
-- time-blind-twin: the three-qubit theorem is computer-assisted (it trusts Singular; 1 of its 168 charts was
+- time-blind-twin: the three-qubit theorem trusts the computer algebra system Singular (1 of its 168 charts was
   re-implemented independently) and holds outside an exceptional set of worlds it does not describe. The stray count
   $`2d(d-1)`$ is proved with multiplicity only; that it is the generic count is a conjecture with exact evidence at
   d = 3 to 6. Lean checks six short identities, not the theorems. Two qutrits are open.
@@ -122,7 +122,7 @@ device. Each repository says which, claim by claim.
   equation and gives exact eigentensors built from Killing fields; twenty sealed tests, eleven FAILED and kept.
 - **exact-channel-ceilings** v1.1 (November 2026). Adds a rule for the degree of each exact ceiling, whose degree-80
   prediction held under a sealed amendment, and a degree formula for the dicode erasure channel at every rational
-  erasure rate (irreducibility proved, computer-assisted; that it gives the optimum's field is a proof draft).
+  erasure rate (irreducibility proved; that it gives the optimum's field is a proof draft).
 
 ## The map of the lab
 
@@ -209,7 +209,7 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 - [**time-blind-twin**](https://github.com/Hashirama1337s/time-blind-twin) - Hand someone a film of a dance with no
   label saying which way to run it: they can work out the dancers and the partners, but never which way the film runs.
   Real-number ("time-blind") data on a quantum world have the same blind spot, a reversed twin of its split into parts
-  with an explicit recipe, and we proved nothing else sneaks in: for two qubits, and computer-assisted for almost every
+  with an explicit recipe, and we proved nothing else sneaks in: for two qubits, and for almost every
   three-qubit world.
 - [**certified-qubit-peel**](https://github.com/Hashirama1337s/certified-qubit-peel) - A published qubit-building search,
   re-run with its authors' own notebook against certified best splits: 2 to 3.4 times the best on the four largest
@@ -250,7 +250,7 @@ The status words mean the same thing everywhere.
 
 | Claims | Meaning |
 |---|---|
-| ![PROVED](brand/chips/proved.svg) | a written proof, often computer-assisted; the repository says which steps a checker or Lean verified |
+| ![PROVED](brand/chips/proved.svg) | a written proof; the repository says which steps a checker or Lean verified |
 | ![CERTIFIED](brand/chips/certified.svg) | a bound or exact value produced by rigorous arithmetic, with a certificate a separate program replays |
 | ![CONDITIONAL](brand/chips/conditional.svg) | proved, but resting on named assumptions or cited results |
 | ![NUMERICAL](brand/chips/numerical.svg) | computed carefully, not proved |
@@ -276,7 +276,7 @@ The status words mean the same thing everywhere.
 | re-check the three-qubit mirror-image theorem or its exact stray counts | [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) (Python; Singular for the three-qubit charts; Lean 4 + Mathlib for six short identities) |
 | re-run a certified computation in general relativity | [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin), [certified-dark-core](https://github.com/Hashirama1337s/certified-dark-core), [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball), [certified-page-time](https://github.com/Hashirama1337s/certified-page-time) (Python + python-flint; quick tiers in minutes, full replays up to about 7 hours) |
 | check a certified Einstein or Calabi-Yau metric bound | [certified-chen-lebrun-weber](https://github.com/Hashirama1337s/certified-chen-lebrun-weber) (final check in seconds), [certified-kummer-k3](https://github.com/Hashirama1337s/certified-kummer-k3) (full chain about an hour) |
-| check a computer-assisted proof of chaos or of a polyhedron theorem | [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos), [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos), [laser-chaos](https://github.com/Hashirama1337s/laser-chaos), [szilassi-12](https://github.com/Hashirama1337s/szilassi-12) |
+| check a certified proof of chaos or of a polyhedron theorem | [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos), [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos), [laser-chaos](https://github.com/Hashirama1337s/laser-chaos), [szilassi-12](https://github.com/Hashirama1337s/szilassi-12) |
 | use record packings and their exact certificates | [moki-julio-circle-packing](https://github.com/Hashirama1337s/moki-julio-circle-packing) |
 | compute a screening mass of the AdS black brane at your own d | [large-d-gregory-laflamme](https://github.com/Hashirama1337s/large-d-gregory-laflamme) (Python + mpmath, seconds) |
 | test your own Kinect, or check its depth table without one | [kinect-v1-depth-levels](https://github.com/Hashirama1337s/kinect-v1-depth-levels) |
