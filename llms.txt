@@ -3,7 +3,7 @@
 > An independent lab for certified computation in mathematics and physics: computer-assisted proofs, rigorous bounds with replayable certificates, and finite steps checked in Lean. Every project ships its code and data and states what was and was not shown; most also ship pre-registered tests, failures included. This file is a structured index for search tools and AI assistants. Please keep each project's status word and hedge when you summarise it.
 
 Lab map (start here): https://github.com/Hashirama1337s
-Byline: Moki & Julio. 27 projects in 7 groups ("doors"). Text and data CC BY 4.0, code MIT, unless a repository says otherwise.
+Byline: Moki & Julio. 28 projects in 7 groups ("doors"). Text and data CC BY 4.0, code MIT, unless a repository says otherwise.
 Review status: all review so far is by internal AI referee seats and independent checker programs. No result has yet been checked by a human expert or passed peer review.
 
 ## Status words
@@ -72,6 +72,7 @@ Review status: all review so far is by internal AI referee seats and independent
 ## Quantum systems and their parts
 
 - [moment-map-local-maxima](https://github.com/Hashirama1337s/moment-map-local-maxima): Which ways of splitting a quantum system into parts are stable (locally least-interacting)? For a simple spectrum (no two energy levels equal), a PROVED exact test, which explains counts McConnell and Jennings had found by computer. Degenerate spectra are open. DOI: https://doi.org/10.5281/zenodo.23275890
+- [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin): Time-blind data (test states built from real numbers only, which cannot tell a film run forwards from the same film run backwards) cannot separate a quantum split into parts from its mirror image, the twin: for an energy operator H and state psi there is an explicit symmetric unitary W = conj(B) B^-1, B the Krylov matrix of (H, psi), and the twin split reproduces every conjugation-even reading. PROVED for two qubits and, computer-assisted (exact computations modulo a prime, transferred to characteristic zero; trusts Singular), for generic three-qubit worlds; an intersection number 2d(d-1) for stray solutions at a 2 x d cut is PROVED with multiplicity under stated hypotheses, while its generic count is a CONJECTURE (exact evidence d = 3..6). Six short Lean 4 identities are kernel-checked; Lean does not check the theorems. Five sealed tests listed, including two FAILED. Internal AI referees, not external peer review. DOI: https://doi.org/10.5281/zenodo.24868500
 - [certified-qubit-peel](https://github.com/Hashirama1337s/certified-qubit-peel): A re-run of a published qubit-building search (arXiv:2606.10004) with its authors' own notebook, against certified best splits. It scores 2 to 3.4 times the best on the four largest splits, finds the best on the six smaller ones, and its headline result holds. The authors never claimed a global optimum. DOI: https://doi.org/10.5281/zenodo.23293218
 
 ## Measuring real devices

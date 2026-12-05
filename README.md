@@ -11,12 +11,12 @@ failures included.
 <a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 10 projects"></a>
 <a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 3 projects"></a>
 <br>
-<a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 2 projects"></a>
+<a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 3 projects"></a>
 <a href="#user-content-measuring-real-devices"><img src="brand/door-devices.svg" width="200" height="84" alt="Measuring real devices: 2 projects"></a>
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, twenty-seven projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, twenty-eight projects. Click a door to jump to its projects.</sub></p>
 
 **Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
@@ -198,6 +198,7 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 - [**moment-map-local-maxima**](https://github.com/Hashirama1337s/moment-map-local-maxima) - Which ways of splitting a
   quantum system into parts are stable (locally least-interacting)? For a simple spectrum, an exact classification with complete
   proofs, which explains class counts McConnell and Jennings had computed numerically; degenerate spectra stay open.
+- [**time-blind-twin**](https://github.com/Hashirama1337s/time-blind-twin) - Probe a quantum world with test states built from real numbers only, which cannot tell a film run forwards from the same film run backwards, and you can never tell the true split into parts from its mirror image, the twin, an explicit matrix built from the energy and the state. Proved for two qubits and, computer-assisted, for almost every three-qubit world; the twin is then the only thing missed.
 - [**certified-qubit-peel**](https://github.com/Hashirama1337s/certified-qubit-peel) - A published qubit-building search,
   re-run with its authors' own notebook against certified best splits: 2 to 3.4 times the best on the four largest
   splits, the best on the six smaller ones, and its headline result (a leftover interaction of about 2.9 percent) holds.
@@ -260,6 +261,7 @@ The status words mean the same thing everywhere.
 | re-check certified capacity windows | [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) (ceiling in under a second, full floor about 25 minutes), [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels) (seconds to a minute) |
 | check equations and exact conic counts of record quartic surfaces | [conic-records](https://github.com/Hashirama1337s/conic-records) (PARI/GP, Singular, msolve, python-flint) |
 | check every line, conic and symmetry of the 56-line surface, or spin it in 3-D | [y56-atlas](https://github.com/Hashirama1337s/y56-atlas) (Python + sympy, about 2 minutes; Lean 4 + Mathlib for the 524 theorems) |
+| re-check the three-qubit mirror-image theorem or its exact stray counts | [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) (Python; Singular for the three-qubit charts; Lean 4 + Mathlib for six short identities) |
 | re-run a certified computation in general relativity | [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin), [certified-dark-core](https://github.com/Hashirama1337s/certified-dark-core), [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball), [certified-page-time](https://github.com/Hashirama1337s/certified-page-time) (Python + python-flint; quick tiers in minutes, full replays up to about 7 hours) |
 | check a certified Einstein or Calabi-Yau metric bound | [certified-chen-lebrun-weber](https://github.com/Hashirama1337s/certified-chen-lebrun-weber) (final check in seconds), [certified-kummer-k3](https://github.com/Hashirama1337s/certified-kummer-k3) (full chain about an hour) |
 | check a computer-assisted proof of chaos or of a polyhedron theorem | [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos), [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos), [laser-chaos](https://github.com/Hashirama1337s/laser-chaos), [szilassi-12](https://github.com/Hashirama1337s/szilassi-12) |
@@ -292,6 +294,7 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 
 | Project | Door | Archive |
 |---|---|---|
+| [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | Quantum systems and their parts | [doi:10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
 | [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | Numbers and Ramanujan | [doi:10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
 | [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | Gravity and black holes | [doi:10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
 | [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) | Information and codes | [doi:10.5281/zenodo.24619820](https://doi.org/10.5281/zenodo.24619820) |
