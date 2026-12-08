@@ -9,7 +9,7 @@ before the decisive run. Failed tests stay on the page, and each repository says
 <p align="center">
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
 <a href="#user-content-chaos-you-can-prove"><img src="brand/door-chaos.svg" width="200" height="84" alt="Chaos you can prove: 3 projects"></a>
-<a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 10 projects"></a>
+<a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 11 projects"></a>
 <a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 3 projects"></a>
 <br>
 <a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 3 projects"></a>
@@ -17,7 +17,7 @@ before the decisive run. Failed tests stay on the page, and each repository says
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, twenty-eight projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, twenty-nine projects. Click a door to jump to its projects.</sub></p>
 
 **Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
@@ -106,6 +106,10 @@ device. Each repository says which, claim by claim.
   re-implemented independently) and holds outside an exceptional set of worlds it does not describe. The stray count
   $`2d(d-1)`$ is proved with multiplicity only; that it is the generic count is a conjecture with exact evidence at
   d = 3 to 6. Lean checks six short identities, not the theorems. Two qutrits are open.
+- kerr-proca-twin-tunnel is a high-precision measurement, not certified: one spin (a = 0.9), one mode (S = +1, fundamental),
+  m from 6 to 128, and no proof of the law (it rests on one named assumption in a WKB derivation). The law is tested at
+  detunings of plus and minus 1/50 only; the exact-threshold test failed, and one sealed test was void (scorer bug). For the
+  scalar cloud the two-term form is already known (Eperon, Ganchev and Santos); what is new is the vector cloud.
 - certified-chen-lebrun-weber is conditional on the results it cites (listed in its paper), one of them a preprint.
 - certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not
   the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one
@@ -113,6 +117,9 @@ device. Each repository says which, claim by claim.
 
 ## Recent releases
 
+- **kerr-proca-twin-tunnel** v1.0 (December 2026). How fast a dark-photon cloud leaks into a spinning black hole, or grows
+  from it, is one tunnelling factor minus a weaker one, spaced by the hole's Boltzmann factor; measured at high precision
+  (not certified) and checked by a blind second solver; five sealed tests HOLD, two FAILED and one VOID, all kept.
 - **time-blind-twin** v1.0 (December 2026). A dance film with no label for which way it runs: real-number
   ("time-blind") probes of a quantum world miss its reversed twin and, for two qubits and generic three-qubit worlds,
   nothing else; five sealed tests, three HOLD and two FAILED, kept. Whether the same holds for two qutrits is open, and a sealed test of it is running.
@@ -156,6 +163,10 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 
 ### Gravity and black holes
 
+- [**kerr-proca-twin-tunnel**](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel) - A spinning black hole can hold a cloud of a hypothetical light particle, a "dark
+  photon", the way an atom holds an electron, and the cloud leaks into the hole or grows from it. For a large cloud the
+  rate is one tunnelling factor minus a second, weaker one, spaced by the hole's Boltzmann factor, and the formula runs
+  straight through the point where the leak changes sign. Measured at high precision, not certified; no proof.
 - [**certified-page-instanton**](https://github.com/Hashirama1337s/certified-page-instanton) - Page's 1978 instanton
   has exactly one unstable direction, proved with replayable certificates, the hardest cells twice; plus exact eigentensors built from symmetries.
 - [**certified-dark-core**](https://github.com/Hashirama1337s/certified-dark-core) - Linear stability of the one-node
@@ -306,6 +317,7 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 
 | Project | Door | Archive |
 |---|---|---|
+| [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel) | Gravity and black holes | [doi:10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) |
 | [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | Quantum systems and their parts | [doi:10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
 | [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | Numbers and Ramanujan | [doi:10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
 | [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | Gravity and black holes | [doi:10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
