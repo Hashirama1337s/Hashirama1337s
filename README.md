@@ -17,7 +17,7 @@ before the decisive run. Failed tests stay on the page, and each repository says
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, 30 projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, thirty projects. Click a door to jump to its projects.</sub></p>
 
 **Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
