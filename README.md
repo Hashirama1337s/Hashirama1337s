@@ -10,14 +10,14 @@ before the decisive run. Failed tests stay on the page, and each repository says
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
 <a href="#user-content-chaos-you-can-prove"><img src="brand/door-chaos.svg" width="200" height="84" alt="Chaos you can prove: 3 projects"></a>
 <a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 11 projects"></a>
-<a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 4 projects"></a>
+<a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 5 projects"></a>
 <br>
 <a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 3 projects"></a>
 <a href="#user-content-measuring-real-devices"><img src="brand/door-devices.svg" width="200" height="84" alt="Measuring real devices: 2 projects"></a>
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, thirty projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, thirty-one projects. Click a door to jump to its projects.</sub></p>
 
 **Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
@@ -202,6 +202,10 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 
 ### Numbers and Ramanujan
 
+- [**debruijn-newman-delta-powers**](https://github.com/Hashirama1337s/debruijn-newman-delta-powers) - Ramanujan's
+  Delta builds a ladder of L-functions, one for each power m. Every rung from m = 2 to 20000 has heat dial below
+  2 log2(m)/m, down to below 0.0014 at m = 20000, where 1950 gave 1/2. Proved, every constant certified under rules
+  sealed before the runs.
 - [**debruijn-newman-every-newform**](https://github.com/Hashirama1337s/debruijn-newman-every-newform) - One heat-flow
   bound for every holomorphic newform of trivial character: 0.4921 where 1950 gave 1/2, 0.4817 for every elliptic
   curve and 0.49201 for Ramanujan's Delta. Proved, every constant certified under rules sealed before the run.
@@ -320,6 +324,7 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 
 | Project | Door | Archive |
 |---|---|---|
+| [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers) | Numbers and Ramanujan | [doi:10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.25332220) |
 | [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform) | Numbers and Ramanujan | [doi:10.5281/zenodo.25314965](https://doi.org/10.5281/zenodo.25314965) |
 | [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel) | Gravity and black holes | [doi:10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) |
 | [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | Quantum systems and their parts | [doi:10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
