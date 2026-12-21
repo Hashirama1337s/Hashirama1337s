@@ -14,10 +14,10 @@ before the decisive run. Failed tests stay on the page, and each repository says
 <br>
 <a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 3 projects"></a>
 <a href="#user-content-measuring-real-devices"><img src="brand/door-devices.svg" width="200" height="84" alt="Measuring real devices: 2 projects"></a>
-<a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 3 projects"></a>
+<a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 4 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, thirty-one projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, thirty-two projects. Click a door to jump to its projects.</sub></p>
 
 **Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
 
@@ -32,6 +32,7 @@ referee rounds only; **none has yet been read by a human expert or passed peer r
 | **Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | ![PROVED](brand/chips/proved.svg) for two qubits and generic three-qubit worlds (the three-qubit step trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured | [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
 | **De Bruijn-Newman constant of an elliptic curve.** $`0 \le \Lambda \le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
 | **The Page instanton.** Page's 1978 Einstein metric on $`\mathbb{CP}^2\#\overline{\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\Delta_L-2\Lambda`$, all sectors counted; "at least one" was proved before, "exactly one" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | ![PROVED](brand/chips/proved.svg) two certificates (the second covers the four hardest cells); finite arithmetic in Lean | [10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
+| **The many-ball trapdoor (grabbag) channel.** With feedback and the worst starting bag, the two-ball bag carries $`0.54246 \le C \le 0.54249`$ bits per use; certified floors and ceilings for bags of 1 to 9 balls, each rung strictly below the last, and a proof that a bigger bag never carries more. [certified-grabbag-ladder](https://github.com/Hashirama1337s/certified-grabbag-ladder) | ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964) |
 | **Blackwell's trapdoor channel (1961).** $`0.5749319 \le C \le 0.5749683`$ bits per use, where the best proven interval we found in print was $`0.5 < C \le 0.5849625`$. [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) | ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961) |
 | **Quartic surfaces with record numbers of conics.** Explicit equations for six smooth quartics with exactly 656, 664, 704, 736, 660 and 640 conics, every conic exact; the 656 surface is real with all its conics real, the most known on a real quartic. Existence and lattice data are Degtyarev's. [conic-records](https://github.com/Hashirama1337s/conic-records) | exact; counts proved by a lattice argument; the 656 surface's reality and intersections ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24413371](https://doi.org/10.5281/zenodo.24413371) |
 | **Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\gamma \in [0.3558019224 \pm 6.97\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877) |
@@ -117,6 +118,9 @@ device. Each repository says which, claim by claim.
 
 ## Recent releases
 
+- **certified-grabbag-ladder** v1.0 (December 2026). The trapdoor channel with a bag of M balls: certified capacity
+  windows for 1 to 9 balls with and without feedback, a short exact proof that a bigger bag never carries more, and the
+  exact zero-error feedback capacity for every bag size; thirteen sealed tests, eight HOLD and five FAILED, all kept.
 - **kerr-proca-twin-tunnel** v1.0 (December 2026). How fast a dark-photon cloud leaks into a spinning black hole, or grows
   from it, is one tunnelling factor minus a weaker one, spaced by the hole's Boltzmann factor; measured at high precision
   (not certified) and checked by a blind second solver; five sealed tests HOLD, two FAILED and one VOID, all kept.
@@ -235,6 +239,9 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 
 ### Information and codes
 
+- [**certified-grabbag-ladder**](https://github.com/Hashirama1337s/certified-grabbag-ladder) - The same ball box with a bag of M balls. For bags of 1 to
+  9 balls, certified floors and ceilings with and without feedback, each rung strictly below the last; for every size,
+  a proof that a bigger bag never does better; with feedback and zero errors, the exact answer for every bag size.
 - [**exact-channel-ceilings**](https://github.com/Hashirama1337s/exact-channel-ceilings) - For five channels with
   memory at rational noise levels, 2 to the minus each standard computed ceiling is an exact algebraic number (a proof draft). Also: 29 exact
   ceilings with replayable certificates, a certified Ising window, one plateau where a longer memory buys nothing, and a
@@ -324,6 +331,7 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 
 | Project | Door | Archive |
 |---|---|---|
+| [certified-grabbag-ladder](https://github.com/Hashirama1337s/certified-grabbag-ladder) | Information and codes | [doi:10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964) |
 | [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers) | Numbers and Ramanujan | [doi:10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.25332220) |
 | [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform) | Numbers and Ramanujan | [doi:10.5281/zenodo.25314965](https://doi.org/10.5281/zenodo.25314965) |
 | [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel) | Gravity and black holes | [doi:10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) |
