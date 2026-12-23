@@ -13,12 +13,12 @@ certified steps yourself, and failed tests stay on the page.
 Our newest work first. These results have been through internal referee rounds only; **no human expert has checked them yet.**
 
 <p align="center">
+<a href="https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable"><img src="brand/card-schrodinger-newton-ripples-unstable.svg" width="410" height="196" alt="Leaks and buckets: A blob held by its own gravity. Give it ripples, one or a billion. Unstable, a wobble grows, shaped like a squeeze. PROVED."></a>
 <a href="https://github.com/Hashirama1337s/certified-grabbag-ladder"><img src="brand/card-certified-grabbag-ladder.svg" width="410" height="196" alt="The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size. CERTIFIED."></a>
 <a href="https://github.com/Hashirama1337s/debruijn-newman-delta-powers"><img src="brand/card-debruijn-newman-delta-powers.svg" width="410" height="196" alt="Ramanujan&#x27;s ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound. PROVED."></a>
 <a href="https://github.com/Hashirama1337s/debruijn-newman-every-newform"><img src="brand/card-debruijn-newman-every-newform.svg" width="410" height="196" alt="One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2. PROVED."></a>
 <a href="https://github.com/Hashirama1337s/kerr-proca-twin-tunnel"><img src="brand/card-kerr-proca-twin-tunnel.svg" width="410" height="196" alt="The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole&#x27;s Hawking factor, at spin 0.9. NUMERICAL."></a>
 <a href="https://github.com/Hashirama1337s/time-blind-twin"><img src="brand/card-time-blind-twin.svg" width="410" height="196" alt="The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds. PROVED."></a>
-<a href="https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve"><img src="brand/card-debruijn-newman-elliptic-curve.svg" width="410" height="196" alt="A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2). PROVED."></a>
 </p>
 
 **PROVED:** a written proof. **CERTIFIED:** a bound a separate program can re-check. **NUMERICAL:** computed carefully, not proved.
@@ -39,7 +39,7 @@ Our newest work first. These results have been through internal referee rounds o
 <p align="center">
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
 <a href="#user-content-chaos-you-can-prove"><img src="brand/door-chaos.svg" width="200" height="84" alt="Chaos you can prove: 3 projects"></a>
-<a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 11 projects"></a>
+<a href="#user-content-gravity-and-black-holes"><img src="brand/door-gravity.svg" width="200" height="84" alt="Gravity and black holes: 12 projects"></a>
 <a href="#user-content-numbers-and-ramanujan"><img src="brand/door-numbers.svg" width="200" height="84" alt="Numbers and Ramanujan: 5 projects"></a>
 <br>
 <a href="#user-content-quantum-systems-and-their-parts"><img src="brand/door-quantum.svg" width="200" height="84" alt="Quantum systems and their parts: 3 projects"></a>
@@ -47,7 +47,7 @@ Our newest work first. These results have been through internal referee rounds o
 <a href="#user-content-information-and-codes"><img src="brand/door-information.svg" width="200" height="84" alt="Information and codes: 4 projects"></a>
 </p>
 
-<p align="center"><sub>Seven doors, thirty-two projects. Click a door to jump to its projects.</sub></p>
+<p align="center"><sub>Seven doors, thirty-three projects. Click a door to jump to its projects.</sub></p>
 
 ## In plain words
 
@@ -132,6 +132,9 @@ questions? They are all listed under [Doors](https://hashirama1337s.github.io/do
 - y56-atlas credits the surface, its 56-line count, its 32 symmetries and its conic count to their published authors;
   its own part is the family through Y56. The 56-line bound is not Lean-checked (it rests on computer algebra), the conic
   count uses one cited lattice number, and a few steps are argued in words.
+- schrodinger-newton-ripples-unstable is about an equation, not nature. It does not say where a rippled blob goes or how fast, and
+  nothing about the smooth blob. The published conjecture on round wobbles (credited) stays open. Its fourth theorem has no second proof for
+  part of its range, and one recent paper that could bear on the main theorem could not be read.
 - certified-dark-core proves linear (spectral) stability only, along one certified continuous family of states
   (locally unique, not globally); the edges are brackets 0.002 wide; nonlinear or orbital stability is not claimed.
 - certified-quantum-ball assumes a Hadamard quantum state respecting self-similarity, whose existence is not proved; it
@@ -198,6 +201,9 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 
 ### Gravity and black holes
 
+- [**schrodinger-newton-ripples-unstable**](https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable) - Hold a quantum blob together with
+  nothing but its own gravity and give it ripples, one or a billion: it is unstable. Proved for every radial bound state of the
+  Schrödinger-Newton equation with at least one node, by finding a growing wobble shaped like a squeeze.
 - [**kerr-proca-twin-tunnel**](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel) - A spinning black hole can hold a cloud of a hypothetical light particle, a "dark
   photon", the way an atom holds an electron, and the cloud leaks into the hole or grows from it. For a large cloud the
   rate is one tunnelling factor minus a second, weaker one, spaced by the hole's Boltzmann factor, and the formula runs
@@ -335,6 +341,7 @@ The status words mean the same thing everywhere.
 | check equations and exact conic counts of record quartic surfaces | [conic-records](https://github.com/Hashirama1337s/conic-records) (PARI/GP, Singular, msolve, python-flint) |
 | check every line, conic and symmetry of the 56-line surface, or spin it in 3-D | [y56-atlas](https://github.com/Hashirama1337s/y56-atlas) (Python + sympy, about 2 minutes; Lean 4 + Mathlib for the 524 theorems) |
 | re-check the three-qubit mirror-image theorem or its exact stray counts | [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) (Python; Singular for the three-qubit charts; Lean 4 + Mathlib for six short identities) |
+| re-check why rippled blobs are unstable | [schrodinger-newton-ripples-unstable](https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable) (Python + python-flint; `run_all.py`, about 6 minutes for the main theorem) |
 | re-run a certified computation in general relativity | [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin), [certified-dark-core](https://github.com/Hashirama1337s/certified-dark-core), [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball), [certified-page-time](https://github.com/Hashirama1337s/certified-page-time) (Python + python-flint; quick tiers in minutes, full replays up to about 7 hours) |
 | check a certified Einstein or Calabi-Yau metric bound | [certified-chen-lebrun-weber](https://github.com/Hashirama1337s/certified-chen-lebrun-weber) (final check in seconds), [certified-kummer-k3](https://github.com/Hashirama1337s/certified-kummer-k3) (full chain about an hour) |
 | check a certified proof of chaos or of a polyhedron theorem | [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos), [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos), [laser-chaos](https://github.com/Hashirama1337s/laser-chaos), [szilassi-12](https://github.com/Hashirama1337s/szilassi-12) |
@@ -371,12 +378,13 @@ used.
 ## All projects
 
 <details>
-<summary><b>All 32 projects, newest first, with their archive links</b></summary>
+<summary><b>All 33 projects, newest first, with their archive links</b></summary>
 
 Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository says otherwise.
 
 | Project | Door | Archive |
 |---|---|---|
+| [schrodinger-newton-ripples-unstable](https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable) | Gravity and black holes | [doi:10.5281/zenodo.25582009](https://doi.org/10.5281/zenodo.25582009) |
 | [certified-grabbag-ladder](https://github.com/Hashirama1337s/certified-grabbag-ladder) | Information and codes | [doi:10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964) |
 | [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers) | Numbers and Ramanujan | [doi:10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.25332220) |
 | [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform) | Numbers and Ramanujan | [doi:10.5281/zenodo.25314965](https://doi.org/10.5281/zenodo.25314965) |
