@@ -1,10 +1,40 @@
 # Moki & Julio
 
-**An independent lab for certified computation in mathematics and physics: rigorous proofs, bounds with
-replayable certificates, and finite steps checked in Lean.**
-A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, every
-certified step comes with the programs and outputs to replay it, and most projects ship a prediction written down and hashed
-before the decisive run. Failed tests stay on the page, and each repository says what was and was not shown.
+<p align="center"><img src="brand/banner.svg" width="840" alt="Moki & Julio. Hard questions, checkable answers. Mathematics and physics, with the working shown."></p>
+
+**An independent lab for certified computation in mathematics and physics.**
+A magic trick hides how it is done; we hand over the deck. Every project ships its code and data, so you can replay the
+certified steps yourself, and failed tests stay on the page.
+
+**Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) · **Reviewers:** [four 30-minute checks](https://hashirama1337s.github.io/for-human-reviewers/) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
+
+## Selected results
+
+Our newest work first. These results have been through internal referee rounds only; **no human expert has checked them yet.**
+
+<p align="center">
+<a href="https://github.com/Hashirama1337s/certified-grabbag-ladder"><img src="brand/card-certified-grabbag-ladder.svg" width="410" height="196" alt="The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size. CERTIFIED."></a>
+<a href="https://github.com/Hashirama1337s/debruijn-newman-delta-powers"><img src="brand/card-debruijn-newman-delta-powers.svg" width="410" height="196" alt="Ramanujan&#x27;s ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound. PROVED."></a>
+<a href="https://github.com/Hashirama1337s/debruijn-newman-every-newform"><img src="brand/card-debruijn-newman-every-newform.svg" width="410" height="196" alt="One dial for infinitely many: Warm any trivial-character newform: its zeros are all in line by here. 0.4921, at most, where 1950 gave 1/2. PROVED."></a>
+<a href="https://github.com/Hashirama1337s/kerr-proca-twin-tunnel"><img src="brand/card-kerr-proca-twin-tunnel.svg" width="410" height="196" alt="The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole&#x27;s Hawking factor, at spin 0.9. NUMERICAL."></a>
+<a href="https://github.com/Hashirama1337s/time-blind-twin"><img src="brand/card-time-blind-twin.svg" width="410" height="196" alt="The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds. PROVED."></a>
+<a href="https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve"><img src="brand/card-debruijn-newman-elliptic-curve.svg" width="410" height="196" alt="A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2). PROVED."></a>
+</p>
+
+**PROVED:** a written proof. **CERTIFIED:** a bound a separate program can re-check. **NUMERICAL:** computed carefully, not proved.
+
+### Earlier highlights
+
+<p align="center">
+<a href="https://github.com/Hashirama1337s/certified-page-instanton"><img src="brand/card-certified-page-instanton.svg" width="410" height="196" alt="The Page instanton: A curved space found in 1978 has just one way to roll downhill. Exactly one, unstable direction, every sector counted. PROVED."></a>
+<a href="https://github.com/Hashirama1337s/certified-trapdoor-channel"><img src="brand/card-certified-trapdoor-channel.svg" width="410" height="196" alt="Blackwell&#x27;s trapdoor: Drop a ball in, a random one falls out. How much can you say? 0.57495 bits, per drop, to within 0.00002. CERTIFIED."></a>
+<a href="https://github.com/Hashirama1337s/conic-records"><img src="brand/card-conic-records.svg" width="410" height="196" alt="Surfaces full of conics: Six record surfaces written out as equations, with every conic exact. 656 real conics, all real: most known on a smooth quartic. CERTIFIED."></a>
+<a href="https://github.com/Hashirama1337s/certified-evans-coleman"><img src="brand/card-certified-evans-coleman.svg" width="410" height="196" alt="The edge of a black hole: A solution sits right at the edge of collapse, and we prove it exists. One growing mode, counting round disturbances only. PROVED."></a>
+<a href="https://github.com/Hashirama1337s/certified-bowen-york-spin"><img src="brand/card-certified-bowen-york-spin.svg" width="410" height="196" alt="The spin ceiling: How fast can one family of computer-built black holes spin? 0.928200, the ceiling on J/M², to six digits. PROVED."></a>
+<a href="https://github.com/Hashirama1337s/certified-page-time"><img src="brand/card-certified-page-time.svg" width="410" height="196" alt="A black hole&#x27;s turning point: In Page&#x27;s model, when does the entropy of a black hole&#x27;s glow turn around? 53.81%, of the way through the hole&#x27;s life. PROVED."></a>
+</p>
+
+## Explore by topic
 
 <p align="center">
 <a href="#user-content-puzzles-and-shapes"><img src="brand/door-puzzles.svg" width="200" height="84" alt="Puzzles and shapes: 4 projects"></a>
@@ -19,33 +49,20 @@ before the decisive run. Failed tests stay on the page, and each repository says
 
 <p align="center"><sub>Seven doors, thirty-two projects. Click a door to jump to its projects.</sub></p>
 
-**Website:** [hashirama1337s.github.io](https://hashirama1337s.github.io/) (every project on one page, with claims, status and DOIs) · Moki & Julio · text and data CC BY 4.0, code MIT, unless a repository says otherwise
-
-## Selected results
-
-Each line is one repository's headline claim, in its own status words. These seven have been through internal
-referee rounds only; **none has yet been read by a human expert or passed peer review.**
-
-| Result | Status | Archive |
-|---|---|---|
-| **The twin tunnel.** A dark-photon cloud around a spinning black hole leaks through two tunnels, not one: the second is weaker by the horizon's Hawking factor, the Boltzmann factor at the black hole's temperature (matched to 0.02%) and subtracts from the first, on both sides of the superradiant threshold (spin 0.9, two tested points). A blind second solver agrees, and the result converts to the physical growth and decay rate. [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel) | ![NUMERICAL](brand/chips/numerical.svg) high precision, not certified; 5 sealed tests HOLD, 2 FAILED, 1 VOID | [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) |
-| **Time-blind data and a quantum split's mirror image.** Like a dance film with no label saying which way to run it: data built from real numbers only cannot tell a quantum world's split into parts from its reversed twin, whose recipe $`W = \overline{B}B^{-1}`$ comes from the energy and the state alone; for two qubits and for generic three-qubit worlds, nothing else sneaks in. [time-blind-twin](https://github.com/Hashirama1337s/time-blind-twin) | ![PROVED](brand/chips/proved.svg) for two qubits and generic three-qubit worlds (the three-qubit step trusts Singular); the stray count $`2d(d-1)`$ is proved with multiplicity, the generic count conjectured | [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) |
-| **De Bruijn-Newman constant of an elliptic curve.** $`0 \le \Lambda \le 0.449938`$ for the L-function of the curve 11a (classical bound $`1/2`$); at our dated search floor, the first explicit bound below $`1/2`$ for any newform of weight 2 or more. [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24668062](https://doi.org/10.5281/zenodo.24668062) |
-| **The Page instanton.** Page's 1978 Einstein metric on $`\mathbb{CP}^2\#\overline{\mathbb{CP}^2}`$ has exactly one negative transverse-traceless mode of $`\Delta_L-2\Lambda`$, all sectors counted; "at least one" was proved before, "exactly one" only computed. [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) | ![PROVED](brand/chips/proved.svg) two certificates (the second covers the four hardest cells); finite arithmetic in Lean | [10.5281/zenodo.24638248](https://doi.org/10.5281/zenodo.24638248) |
-| **The many-ball trapdoor (grabbag) channel.** With feedback and the worst starting bag, the two-ball bag carries $`0.54246 \le C \le 0.54249`$ bits per use; certified floors and ceilings for bags of 1 to 9 balls, each rung strictly below the last, and a proof that a bigger bag never carries more. [certified-grabbag-ladder](https://github.com/Hashirama1337s/certified-grabbag-ladder) | ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964) |
-| **Blackwell's trapdoor channel (1961).** $`0.5749319 \le C \le 0.5749683`$ bits per use, where the best proven interval we found in print was $`0.5 < C \le 0.5849625`$. [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) | ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24443961](https://doi.org/10.5281/zenodo.24443961) |
-| **Quartic surfaces with record numbers of conics.** Explicit equations for six smooth quartics with exactly 656, 664, 704, 736, 660 and 640 conics, every conic exact; the 656 surface is real with all its conics real, the most known on a real quartic. Existence and lattice data are Degtyarev's. [conic-records](https://github.com/Hashirama1337s/conic-records) | exact; counts proved by a lattice argument; the 656 surface's reality and intersections ![CERTIFIED](brand/chips/certified.svg) | [10.5281/zenodo.24413371](https://doi.org/10.5281/zenodo.24413371) |
-| **Critical collapse of radiation.** The Evans-Coleman self-similar solution exists and has exactly one growing spherical mode (analytic through the sonic point), with critical exponent $`\gamma \in [0.3558019224 \pm 6.97\times 10^{-11}]`$. [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman) | ![PROVED](brand/chips/proved.svg) | [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877) |
-
 ## In plain words
 
-We do computational research: proofs a computer can check, very precise calculations with guaranteed error bars, and
-measurements of real devices. **The idea in one picture:** a kitchen where every dish arrives with its recipe, the
-shopping list, and a note on what burned. **Where the picture breaks:** tasting a dish is not proving it. Some results
-here are proofs that an independent checker program verifies; others are numerical, simulated or measured on one
+We take questions that nobody has settled, work out an answer, and publish everything needed to check it. Some answers
+are proofs that a separate program has checked. Others are careful calculations, simulations, or measurements of one
 device. Each repository says which, claim by claim.
 
 ## How we work
+
+- **We predict first.** Before a decisive run, we write down the prediction and what would count as failure, and lock it.
+- **We show our failures.** Tests that did not pass stay on the page, marked FAILED or VOID.
+- **You can re-run it.** The certified steps come with the code, the data and the output you should see.
+
+<details>
+<summary><b>The full method</b></summary>
 
 - **Certificates.** Certified steps use exact rational arithmetic or interval (ball) arithmetic with outward
   rounding. Each ships a certificate, a checker, the commands and the expected output, so anyone can replay it.
@@ -61,11 +78,12 @@ device. Each repository says which, claim by claim.
 - **Failures on the record.** Failed and void tests stay on every scorecard, marked FAILED or VOID; corrections and
   errata are published in the open.
 
+</details>
+
 ## What we do not claim
 
 - **No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker
-  programs, not by human peer review. For some proofs (ramanujan-septic-galois and both de Bruijn-Newman repositories) the repository says
-  so in its first line. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.
+  programs, not by human peer review. For some proofs (ramanujan-septic-galois and the de Bruijn-Newman repositories) the repository says so near the top of its page. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.
 - "We found no earlier ..." is a search floor (a dated search of named sources), not a clearance.
 - Certified steps trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point,
   and some are conditional on cited results. Each repository names its assumptions.
@@ -73,7 +91,8 @@ device. Each repository says which, claim by claim.
 - Records can fall: circle-packing lists every packing others have since beaten or tied.
 - The Wi-Fi cell is a simulation study; the Kinect results are one unit, one operator.
 
-**Limits of individual projects.**
+<details>
+<summary><b>Limits of some projects</b></summary>
 
 - debruijn-newman-elliptic-curve bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis;
   the gain over $`1/2`$ is modest. Its novelty rests on a dated search floor (arXiv to 2026-11-04, Zenodo to 2026-11-29).
@@ -115,25 +134,13 @@ device. Each repository says which, claim by claim.
 - certified-kummer-k3 is conditional on a floating-point rounding assumption and on standard facts it cites; it is not
   the first certified K3 metric (that is the Fermat quartic) and not the first explicit gluing bound (a hand-proved one
   exists on a Calabi-Yau threefold). Its paper credits both.
+- certified-grabbag-ladder gives windows, not exact Shannon capacities, for two or more balls; the strict fall is certified
+  for 1 to 9 balls only, and its hand proofs are refereed internally.
+- debruijn-newman-delta-powers claims nothing past m = 20000 and does not prove that the bound tends to 0.
+- debruijn-newman-every-newform covers holomorphic newforms of trivial character only, and single functions can have
+  better bounds. Neither bears on the Riemann hypothesis.
 
-## Recent releases
-
-- **certified-grabbag-ladder** v1.0 (December 2026). The trapdoor channel with a bag of M balls: certified capacity
-  windows for 1 to 9 balls with and without feedback, a short exact proof that a bigger bag never carries more, and the
-  exact zero-error feedback capacity for every bag size; thirteen sealed tests, eight HOLD and five FAILED, all kept.
-- **kerr-proca-twin-tunnel** v1.0 (December 2026). How fast a dark-photon cloud leaks into a spinning black hole, or grows
-  from it, is one tunnelling factor minus a weaker one, spaced by the hole's Boltzmann factor; measured at high precision
-  (not certified) and checked by a blind second solver; five sealed tests HOLD, two FAILED and one VOID, all kept.
-- **time-blind-twin** v1.0 (December 2026). A dance film with no label for which way it runs: real-number
-  ("time-blind") probes of a quantum world miss its reversed twin and, for two qubits and generic three-qubit worlds,
-  nothing else; five sealed tests, three HOLD and two FAILED, kept. Whether the same holds for two qutrits is open, and a sealed test of it is running.
-- **debruijn-newman-elliptic-curve** v1.0 (November 2026). The degree-two method ported to weight 2; six sealed tests,
-  all HOLD (two under sealed amendments).
-- **certified-page-instanton** v1.0 (November 2026). Also identifies two coefficient slips in a published master
-  equation and gives exact eigentensors built from Killing fields; twenty sealed tests, eleven FAILED and kept.
-- **exact-channel-ceilings** v1.1 (November 2026). Adds a rule for the degree of each exact ceiling, whose degree-80
-  prediction held under a sealed amendment, and a degree formula for the dicode erasure channel at every rational
-  erasure rate (irreducibility proved; that it gives the optimum's field is a proof draft).
+</details>
 
 ## The map of the lab
 
@@ -207,8 +214,8 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 ### Numbers and Ramanujan
 
 - [**debruijn-newman-delta-powers**](https://github.com/Hashirama1337s/debruijn-newman-delta-powers) - Ramanujan's
-  Delta builds a ladder of L-functions, one for each power m. Every rung from m = 2 to 20000 has heat dial below
-  2 log2(m)/m, down to below 0.0014 at m = 20000, where 1950 gave 1/2. Proved, every constant certified under rules
+  Delta builds a ladder of L-functions, one for each power m. Every rung from m = 1 to 20000 has a heat dial
+  proved to be below 1/2, the 1950 value, falling below 0.0014 at m = 20000. Proved, every constant certified under rules
   sealed before the runs.
 - [**debruijn-newman-every-newform**](https://github.com/Hashirama1337s/debruijn-newman-every-newform) - One heat-flow
   bound for every holomorphic newform of trivial character: 0.4921 where 1950 gave 1/2, 0.4817 for every elliptic
@@ -221,7 +228,7 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
   gives 1/2; we found no earlier bound below 1/2 in degree 2. Nothing here bears on the Riemann hypothesis.
 - [**debruijn-newman-elliptic-curve**](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) - The same
   constant for the elliptic curve of conductor 11, bounded by 0.449938; at our dated search floor, the first explicit bound
-  for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.
+  below 1/2 for any newform of weight 2 or more. It bears on neither BSD nor the Riemann hypothesis.
 
 ### Quantum systems and their parts
 
@@ -239,7 +246,7 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
 
 ### Information and codes
 
-- [**certified-grabbag-ladder**](https://github.com/Hashirama1337s/certified-grabbag-ladder) - The same ball box with a bag of M balls. For bags of 1 to
+- [**certified-grabbag-ladder**](https://github.com/Hashirama1337s/certified-grabbag-ladder) - A bag of M balls: drop one in, and a random one falls out. For bags of 1 to
   9 balls, certified floors and ceilings with and without feedback, each rung strictly below the last; for every size,
   a proof that a bigger bag never does better; with feedback and zero errors, the exact answer for every bag size.
 - [**exact-channel-ceilings**](https://github.com/Hashirama1337s/exact-channel-ceilings) - For five channels with
@@ -290,10 +297,15 @@ The status words mean the same thing everywhere.
 
 ## Where to start
 
+<details>
+<summary><b>Pick a job, get the right repository</b></summary>
+
 | If you want to... | Start here |
 |---|---|
 | replay a winding-number proof for an elliptic curve's heat-flowed L-function | [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve) (Python with gmpy2, mpmath, python-flint; about 5 minutes) |
 | replay the count of unstable directions of the Page instanton | [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton) (Python with python-flint, sympy, numpy, mpmath; minutes per certificate) |
+| re-check the newest number-theory bounds | [debruijn-newman-delta-powers](https://github.com/Hashirama1337s/debruijn-newman-delta-powers), [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform) (commands in each REPRODUCE.md) |
+| re-check the many-ball bag channel | [certified-grabbag-ladder](https://github.com/Hashirama1337s/certified-grabbag-ladder) (commands in REPRODUCE.md) |
 | replay exact ceilings of channels with memory | [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings) (Python with python-flint, mpmath; seconds per certificate) |
 | re-check certified capacity windows | [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel) (ceiling in under a second, full floor about 25 minutes), [certified-memory-channels](https://github.com/Hashirama1337s/certified-memory-channels) (seconds to a minute) |
 | check equations and exact conic counts of record quartic surfaces | [conic-records](https://github.com/Hashirama1337s/conic-records) (PARI/GP, Singular, msolve, python-flint) |
@@ -310,7 +322,12 @@ The status words mean the same thing everywhere.
 Each repository lists its exact commands and expected outputs, and each carries a DOI so you can cite the version you
 used.
 
+</details>
+
 ## Words you will meet
+
+<details>
+<summary><b>Ten terms, one line each</b></summary>
 
 - **Computer-assisted proof** - a proof in which a computer does an exhaustive search or rigorously bounded arithmetic
   that anyone can re-run.
@@ -325,7 +342,12 @@ used.
 - **Search floor** - the dated list of sources we searched before saying something looked new.
 - **DOI** - a permanent link to an archived, citable version.
 
+</details>
+
 ## All projects
+
+<details>
+<summary><b>All 32 projects, newest first, with their archive links</b></summary>
 
 Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository says otherwise.
 
@@ -363,6 +385,8 @@ Newest first. Text and data are CC BY 4.0 and code is MIT unless a repository sa
 | [szilassi-12](https://github.com/Hashirama1337s/szilassi-12) | Puzzles and shapes | [doi:10.5281/zenodo.23003257](https://doi.org/10.5281/zenodo.23003257) |
 | [moki-julio-circle-packing](https://github.com/Hashirama1337s/moki-julio-circle-packing) | Puzzles and shapes | [doi:10.5281/zenodo.22981305](https://doi.org/10.5281/zenodo.22981305) |
 | [kinect-v1-depth-levels](https://github.com/Hashirama1337s/kinect-v1-depth-levels) | Measuring real devices | [doi:10.5281/zenodo.22984914](https://doi.org/10.5281/zenodo.22984914) |
+
+</details>
 
 ---
 
