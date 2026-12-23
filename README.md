@@ -71,7 +71,7 @@ device. Each repository says which, claim by claim.
 - **Blind replication.** In most recent projects, headline numbers are recomputed by a separately briefed seat that
   works from the specification and does not see the first code or the prediction. Where a blind seat saw more, or a
   step was not replicated, the repository says so.
-- **Hostile referees.** In most recent projects, releases go through adversarial referee rounds by seats briefed to
+- **Strict referees.** In most recent projects, releases go through strict referee rounds by seats briefed to
   find errors, and the fixes are applied before release. This is not peer review.
 - **Lean.** Where a step reduces to a finite statement about numbers, it is checked in Lean 4 with Mathlib. Coverage is
   partial, and each repository lists what Lean checked.
@@ -79,6 +79,30 @@ device. Each repository says which, claim by claim.
   errata are published in the open.
 
 </details>
+
+## People carrying these questions further
+
+Thank you. We put our work out so that others can use it, test it and go past it. When somebody does, the science gains.
+These are the works we know of on 23 December 2026. We have read them but not re-run their proofs, and being listed does
+not mean that someone reviewed or endorses our work.
+
+- **Andrei Pirozhkov** answered a question we left open: a preprint ([arXiv:2612.22739](https://arxiv.org/abs/2612.22739))
+  reporting a proof that no 12-face solid with every two faces sharing exactly one edge exists, for simple faces lying in
+  distinct planes ([szilassi-12](https://github.com/Hashirama1337s/szilassi-12)).
+- **kaoalllex** ([Polyhedrons](https://github.com/kaoalllex/polyhedrons)) reports our no-symmetry result with a separate
+  program, in all 25 cases, including 21 that our own second program never finished.
+- **seshat1789** ([Leaps in Bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/490)) gave Lean proofs for the best
+  packings of 17 and 20 circles in a triangle, and a note on the two arrangements of 16
+  ([moki-julio-circle-packing](https://github.com/Hashirama1337s/moki-julio-circle-packing)).
+- **F. van den Berg** gave a second, separate [verification for 20 circles](https://doi.org/10.5281/zenodo.25295678).
+- **Benjamin Meadows** ([packing-records](https://github.com/TheBenMeadows/packing-records)) has improved 21 of our sphere
+  packings, starting from our files.
+- **Kerem Özdemir** compares [triangle packings](https://doi.org/10.5281/zenodo.23685335) with ours, and found ten larger
+  than any public value the author knew of.
+
+The exact versions we read are in a [dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-23.md)
+(SHA-256 `f4ddd4e1bccd417b15e49269462c1ceeab17af7139d142933b2833f6d915dbea`). Would you like to try one of our open
+questions? They are all listed under [Doors](https://hashirama1337s.github.io/doors/).
 
 ## What we do not claim
 
