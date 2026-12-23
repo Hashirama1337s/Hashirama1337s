@@ -82,13 +82,13 @@ device. Each repository says which, claim by claim.
 
 ## What we do not claim
 
-- **No human expert has checked this work yet.** Review so far is by internal AI referee seats and independent checker
-  programs, not by human peer review. For some proofs (ramanujan-septic-galois and the de Bruijn-Newman repositories) the repository says so near the top of its page. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited.
+- **As far as we know, no human expert has reviewed this work yet.** Review so far is by internal AI referee seats and independent checker
+  programs, not by human peer review. For some proofs (ramanujan-septic-galois and the de Bruijn-Newman repositories) the repository says so near the top of its page. An expert reading is the real bar, and [here is how to give one](https://hashirama1337s.github.io/for-human-reviewers/): four 30-minute checks, and how a review is noticed and credited. People who have answered our open questions, checked a result or improved on our packings are [credited there, with thanks](https://hashirama1337s.github.io/for-human-reviewers/).
 - "We found no earlier ..." is a search floor (a dated search of named sources), not a clearance.
 - Certified steps trust their arithmetic library; some also assume correctly rounded IEEE 754 floating point,
   and some are conditional on cited results. Each repository names its assumptions.
 - A bound is a bound: the channel windows do not say where a capacity lies inside them, and a ceiling is not a capacity.
-- Records can fall: circle-packing lists every packing others have since beaten or tied.
+- Records are meant to be improved: circle-packing lists, with thanks, every packing others have since improved or matched.
 - The Wi-Fi cell is a simulation study; the Kinect results are one unit, one operator.
 
 <details>
@@ -159,7 +159,7 @@ Pick the door that draws you. Each line is one project's plain hook; the reposit
   independent checker reads.
 - [**moki-julio-circle-packing**](https://github.com/Hashirama1337s/moki-julio-circle-packing) - 6,071 record packings
   of equal circles, spheres and higher-dimensional balls, each verified by two independent exact checkers; others have
-  since beaten or tied 2,008 of them, and 4,063 were still best known on 2026-10-18.
+  since improved or matched 2,008 of them, and 4,063 were still best known on 2026-10-18.
 
 ### Chaos you can prove
 
